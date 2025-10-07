@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+opencv-python
+pillow
+matplotlib
+scikit-learn
+tqdm
+labelImg # optional, for labeling GUI
+streamlit
+albumentations
